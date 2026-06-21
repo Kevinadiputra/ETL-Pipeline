@@ -1,0 +1,12 @@
+Cara menjalankan ETL:
+python main.py
+
+Cara menjalankan unit test:
+python -m pytest tests
+
+Cara menjalankan coverage:
+coverage run -m pytest tests
+coverage report
+
+URL Google Sheets:
+https://docs.google.com/spreadsheets/d/1OsVjlGFLeGxOvtRlhR9LFWAhakCQwWB7Xfwz2Jl7jEY/edit?usp=sharing
